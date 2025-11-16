@@ -1,0 +1,13 @@
+:root{
+  --primary: #007BFF;
+  --success: #28A745;
+  --text: #343A40;
+}
+body{font-family: 'Roboto',sans-serif;color:var(--text);}
+.card-title{font-size:1rem;}
+.card-text{font-size:0.9rem}
+.btn:focus{box-shadow:none}
+/* Ajustes para el recibo (jsPDF) */
+/* Estilos UI adicionales */
+.badge{font-size:0.8rem}
+#cart-items{max-height:45vh}
